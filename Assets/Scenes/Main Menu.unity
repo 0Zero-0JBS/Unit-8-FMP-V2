@@ -3696,7 +3696,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManagerScript
   audioMixer: {fileID: 24100000, guid: d3b6415d484053f46a5d3a1d57e9e10d, type: 2}
+  musicMixerGroup: {fileID: 0}
   musicSource: {fileID: 1308383190}
+  thrustSource: {fileID: 0}
   sfxPoolSize: 20
   explosionSound: {fileID: 8300000, guid: 291884181e6693440ac7f87f6b547d97, type: 3}
   hitSound: {fileID: 8300000, guid: 5cc6bc51d026d4c4cb772e2b853fdecb, type: 3}
@@ -4516,7 +4518,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Galactic
 
-    Survivour'
+    Survivor'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3bac4ba983b1c6d4d8d0faa5c801317e, type: 2}
   m_sharedMaterial: {fileID: -5203016101576515924, guid: 3bac4ba983b1c6d4d8d0faa5c801317e, type: 2}
